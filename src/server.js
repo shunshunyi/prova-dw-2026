@@ -11,7 +11,7 @@ async function start() {
     
     app.listen(PORT, () => {
       console.log(`Servidor rodando na porta ${PORT}`);
-      console.log(`Documentação Swagger disponível em: http://localhost/api-docs`);
+      console.log(`Documentação Swagger disponível em: http://localhost:8080/api-docs/`);
     });
   } catch (error) {
     console.error('Não foi possível conectar ao banco de dados:', error);
